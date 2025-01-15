@@ -1,6 +1,7 @@
 # Login Page Beschreibung
 
 ***
+
 ## **Übersicht**
 
 Die **Login-Page** ermöglicht den sicheren Zugang zur Anwendung. Sie bietet eine minimalistische und benutzerfreundliche Oberfläche mit Feldern für die Eingabe der Zugangsdaten (Benutzername und Passwort) sowie einen Button zum Login.
@@ -19,3 +20,23 @@ Die **Login-Page** ermöglicht den sicheren Zugang zur Anwendung. Sie bietet ein
 
 - **Username:** Ein Textfeld zur Eingabe des Benutzernamens.
 - **Password:** Ein Textfeld für das Passwort (versteckte Eingabe).
+
+### **3. Login-Button**
+
+- Unterhalb der Eingabefelder befindet sich ein blauer **"Login"**-Button:
+  - Bei Klick wird die Authentifizierung gestartet.
+  - Der Button ist gut sichtbar durch eine auffällige Farbgebung.
+
+---
+
+## **Design-Highlights**
+
+- **Zentrierung:** Das Login-Formular ist mittig auf der Seite ausgerichtet.
+- **Minimalismus:** Das Design verwendet helle Farben und klare Abstände für ein aufgeräumtes Layout.
+
+---
+
+## **Technische Details**
+
+- **Formularübermittlung:** Die eingegebenen Daten werden für die Authentifizierung übermittelt.
+- **Fehlerbehandlung:** Fehlermeldungen ("Invalid username or password") können angezeigt werden, um den Benutzer bei falscher Eingabe zu informieren.
