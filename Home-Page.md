@@ -71,4 +71,3 @@ Die **Home Page** der Zoo-Anwendung zeigt eine interaktive und benutzerfreundlic
 
 - Integration von Animationen für ein flüssigeres Ein-/Ausblenden der Sidebar.
 - Erweiterung der Event-Übersicht mit zusätzlichen Informationen und Aktionen wie „Jetzt teilnehmen“ oder „Tickets buchen“.
-- Authentifikation hinzufügen, damit User Möglichkeit hat, sich mit eigenen Daten an- bzw. abzumelden.  
