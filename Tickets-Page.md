@@ -20,12 +20,13 @@ Die **Tickets Page** zeigt eine detaillierte Auflistung der Eintrittspreise für
 ### **2. Seitenleiste (Sidebar)**
 
 Die Sidebar bietet verschiedene Navigationslinks:
-- **General:** Allgemeine Informationen über den Zoo.
-- **Zoo Map:** Übersichtskarte des Zoos.
-- **Tickets:** Übersicht über Ticketoptionen, aktuell User befindet sich hier
-- **Fotospots:** Informationen zu besonderen Fotospots im Zoo 
-- **Waiting Time Tracking:** Anzeige der Wartezeiten bei Attraktionen
-- **Food and Drinks:** Übersicht der Restaurants und Snackstände im Zoo
+- Die Sidebar wird auf der linken Seite angezeigt und bietet Zugriff auf verschiedene Seiten im Zoo-Webapplikation:
+  - **General:** Home Page, allgemeine Informationen über den Zoo
+  - **Zoo Map:** Karte des Zoos, aktuell User befindet sich hier
+  - **Tickets:** Übersicht über Ticketoptionen
+  - **Fotospots:** Informationen zu besonderen Fotospots im Zoo
+  - **Waiting Time Tracking:** Anzeige der Wartezeiten bei Attraktionen
+  - **Food and Drinks:** Übersicht der Restaurants und Snackstände im Zoo
 - **Branding:** Im unteren Bereich der Sidebar befindet sich das BBW-Logo (Berufsbildungsschule Winterthur).
 
 ## **3. Hauptinhalt (Content Area)**
