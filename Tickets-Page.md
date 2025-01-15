@@ -23,9 +23,9 @@ Die Sidebar bietet verschiedene Navigationslinks:
 - **General:** Allgemeine Informationen über den Zoo.
 - **Zoo Map:** Übersichtskarte des Zoos.
 - **Tickets:** Übersicht über Ticketoptionen, aktuell User befindet sich hier
-- **Fotospots:** Informationen zu besonderen Fotospots im Zoo
-  - **Waiting Time Tracking:** Anzeige der Wartezeiten bei Attraktionen
-  - **Food and Drinks:** Übersicht der Restaurants und Snackstände im Zoo
+- **Fotospots:** Informationen zu besonderen Fotospots im Zoo 
+- **Waiting Time Tracking:** Anzeige der Wartezeiten bei Attraktionen
+- **Food and Drinks:** Übersicht der Restaurants und Snackstände im Zoo
 - **Branding:** Im unteren Bereich der Sidebar befindet sich das BBW-Logo (Berufsbildungsschule Winterthur).
 
 ## **3. Hauptinhalt (Content Area)**
