@@ -22,8 +22,8 @@ Die **Tickets Page** zeigt eine detaillierte Auflistung der Eintrittspreise für
 Die Sidebar bietet verschiedene Navigationslinks:
 - Die Sidebar wird auf der linken Seite angezeigt und bietet Zugriff auf verschiedene Seiten im Zoo-Webapplikation:
   - **General:** Home Page, allgemeine Informationen über den Zoo
-  - **Zoo Map:** Karte des Zoos, aktuell User befindet sich hier
-  - **Tickets:** Übersicht über Ticketoptionen
+  - **Zoo Map:** Karte des Zoos
+  - **Tickets:** Übersicht über Ticketoptionen, aktuell User befindet sich hier
   - **Fotospots:** Informationen zu besonderen Fotospots im Zoo
   - **Waiting Time Tracking:** Anzeige der Wartezeiten bei Attraktionen
   - **Food and Drinks:** Übersicht der Restaurants und Snackstände im Zoo
