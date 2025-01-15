@@ -7,7 +7,7 @@
 Die **Wartezeiten-Page** bietet eine Übersicht der aktuellen Besucherzahlen an verschiedenen Attraktionen im Zoo. Sie zeigt an, wie viele Personen sich derzeit an den jeweiligen Orten befinden und ermöglicht den Nutzern, sich selbst über den Button **„Bin dabei!“** zu registrieren.
 
 ***
-![image](https://github.com/user-attachments/assets/128bec88-224e-4037-9096-8d3e8a717cf5)
+![image](https://github.com/user-attachments/assets/d5976511-0394-4cfe-a555-633efa2c745c)
 ***
 ## **Seitenaufbau**
 
