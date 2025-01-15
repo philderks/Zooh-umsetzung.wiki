@@ -21,8 +21,8 @@ Die **Zoo Map Page** bietet eine statische Übersicht über den gesamten Zoo mit
 ### **2. Seitenleiste (Sidebar)**
 
 - Die Sidebar wird auf der linken Seite angezeigt und bietet Zugriff auf verschiedene Seiten im Zoo-Webapplikation:
-  - **General:** Home Page, wo sich der User aktuell befindet
-  - **Zoo Map:** Karte des Zoos
+  - **General:** Home Page, allgemeine Informationen über den Zoo
+  - **Zoo Map:** Karte des Zoos, aktuell User befindet sich hier
   - **Tickets:** Übersicht über Ticketoptionen
   - **Fotospots:** Informationen zu besonderen Fotospots im Zoo
   - **Waiting Time Tracking:** Anzeige der Wartezeiten bei Attraktionen
